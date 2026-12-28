@@ -1,6 +1,0 @@
-import{c as a,q as i,T as d,I as x,j as e}from"./app-K4iVYvtT.js";/**
- * @license lucide-react v0.469.0 - ISC
- *
- * This source code is licensed under the ISC license.
- * See the LICENSE file in the root directory of this source tree.
- */const l=a("CircleAlert",[["circle",{cx:"12",cy:"12",r:"10",key:"1mglay"}],["line",{x1:"12",x2:"12",y1:"8",y2:"12",key:"1pkeuh"}],["line",{x1:"12",x2:"12.01",y1:"16",y2:"16",key:"4dfq90"}]]),b={info:{bg:"bg-accent-soft",border:"border-s-primary",text:"text-text",icon:x},note:{bg:"bg-note-bg",border:"border-s-note-border",text:"text-note-text",icon:l},urgent:{bg:"bg-urgent-soft",border:"border-s-urgent-border",text:"text-urgent-text",icon:d},safe:{bg:"bg-safe-soft",border:"border-s-safe-border",text:"text-safe-text",icon:i}};function f({tone:r,title:s,children:o,className:n=""}){const t=b[r],c=t.icon;return e.jsx("div",{className:`rounded-md border-s-[3px] p-4 text-[14.5px] leading-[1.7] ${t.bg} ${t.border} ${t.text} ${n}`,role:r==="urgent"?"alert":void 0,children:e.jsxs("div",{className:"flex items-start gap-2.5",children:[e.jsx(c,{className:"w-5 h-5 shrink-0 mt-0.5",strokeWidth:2,"aria-hidden":"true"}),e.jsxs("div",{className:"min-w-0 flex-1",children:[s&&e.jsx("strong",{className:"block font-bold mb-1",children:s}),e.jsx("div",{children:o})]})]})})}export{f as C,l as a};
