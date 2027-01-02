@@ -1,3 +1,2 @@
 User-agent: *
-Allow: /
-Sitemap: https://merithealth-eg.github.io/merit-sexual-health-guide/sitemap.xml
+Disallow: /
